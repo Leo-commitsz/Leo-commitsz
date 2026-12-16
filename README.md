@@ -95,11 +95,8 @@ node, docker, render y supabase. hago la web, la api y lo que haya en medio
 **peach** — clon de apple music para android. música en la nube, letras en vivo, canvas y una ui hecha en compose  
 [innertify.cloud](https://innertify.cloud)
 
-**kuhaku 2000** — cliente y api de películas y series. catálogo, servidores y descargas offline  
+**Asteria** — api de películas y series. catálogo, servidores y descargas offline  
 [documentación](https://innertify.cloud/kuhaku)
-
-**nocturne music** — reproductor pwa estático, sin backend ni instalación  
-[github pages](https://leo-commitsz.github.io/nocturne-music/)
 
 <p align="center">
   <img src="assets/divider.svg" width="100%" alt="">
