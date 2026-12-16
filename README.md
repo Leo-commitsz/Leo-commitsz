@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/hero-y2k.svg" width="100%" alt="hola, soy leo — ingeniería inversa · android · scraping · videojuegos">
+  <img src="assets/hero-y2k.svg" width="100%" alt="hola, soy leo — ingeniería inversa · streaming · android · scripts">
 </p>
 
 <p align="center">
@@ -8,12 +8,12 @@
 
 <p align="center">
   <a href="https://innertify.cloud" target="_blank">
-    <img src="assets/ipod.svg" width="240" alt="iPod classic con InnerTify sonando">
+    <img src="assets/ipod.svg" width="240" alt="iPod classic con Peach sonando">
   </a>
 </p>
 
 <p align="center">
-  <sub>♪ now playing: <strong>innertify</strong> — tu música, sin límites · <a href="https://innertify.cloud">innertify.cloud</a></sub>
+  <sub>♪ now playing: <strong>peach</strong> — música en la nube, letras en vivo · <a href="https://innertify.cloud">innertify.cloud</a></sub>
 </p>
 
 <p align="center">
@@ -81,11 +81,10 @@ node, docker, render y supabase. hago la web, la api y lo que haya en medio
   <img src="https://cdn.simpleicons.org/docker/2496ED" width="42" height="42" alt="Docker" title="Docker">&nbsp;
   <img src="https://cdn.simpleicons.org/linux/FCC624" width="42" height="42" alt="Linux" title="Linux">&nbsp;
   <img src="https://cdn.simpleicons.org/nodedotjs/5FA04E" width="42" height="42" alt="Node.js" title="Node.js">&nbsp;
-  <img src="https://cdn.simpleicons.org/supabase/3ECF8E" width="42" height="42" alt="Supabase" title="Supabase">&nbsp;
-  <img src="https://cdn.simpleicons.org/godotengine/478CBF" width="42" height="42" alt="Godot" title="Godot">
+  <img src="https://cdn.simpleicons.org/supabase/3ECF8E" width="42" height="42" alt="Supabase" title="Supabase">
 </p>
 
-<p align="center"><sub>android · jetpack compose · gradle · git · docker · linux · node.js · supabase · godot</sub></p>
+<p align="center"><sub>android · jetpack compose · gradle · git · docker · linux · node.js · supabase</sub></p>
 
 <p align="center">
   <img src="assets/divider.svg" width="100%" alt="">
@@ -93,7 +92,7 @@ node, docker, render y supabase. hago la web, la api y lo que haya en medio
 
 ### ✧ proyectos
 
-**innertify** — reproductor de música para android y android tv. catálogo, streaming, descargas, letras y una ui hecha en compose  
+**peach** — clon de apple music para android. música en la nube, letras en vivo, canvas y una ui hecha en compose  
 [innertify.cloud](https://innertify.cloud)
 
 **kuhaku 2000** — cliente y api de películas y series. catálogo, servidores y descargas offline  
@@ -101,21 +100,6 @@ node, docker, render y supabase. hago la web, la api y lo que haya en medio
 
 **nocturne music** — reproductor pwa estático, sin backend ni instalación  
 [github pages](https://leo-commitsz.github.io/nocturne-music/)
-
-<p align="center">
-  <img src="assets/divider.svg" width="100%" alt="">
-</p>
-
-### ✧ godot y lo que viene
-
-actualmente estoy con **godot**. quiero hacer un juego pequeño, terminarlo y aprender el motor haciendo, no solo mirando tutoriales
-
-lo que tengo en mente:
-
-- un juego en godot con una idea corta y bien ejecutada
-- herramientas para automatizar análisis de apks y reversing
-- una app de escritorio para editar metadatos y organizar música
-- más scrapers y apis para proyectos propios
 
 <p align="center">
   <img src="assets/divider.svg" width="100%" alt="">
